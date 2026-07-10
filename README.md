@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Georg 👋
 
-<!--
-**lempertoo/lempertoo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm interested in Python automation, developer tools and open source.
 
-Here are some ideas to get you started:
+## Current focus
+- Python
+- Git
+- CLI tools
+- Automation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- Event planner
+- Book collection manager
+- File utilities
+- Simple APIs
+
+Always learning and building
