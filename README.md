@@ -4,6 +4,7 @@ I'm interested in Python automation, developer tools and open source.
 
 ## Current focus
 - Python
+- Go
 - Git
 - CLI tools
 - Automation
