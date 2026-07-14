@@ -1,4 +1,4 @@
-# Hi, I'm Georg 👋
+# Hi, I'm Georg 
 
 I'm interested in Python automation, developer tools and open source.
 
